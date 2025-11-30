@@ -1,0 +1,7 @@
+<h1>Erro</h1>
+<p>Algo deu errado.</p>
+
+<?php if (!empty($this->exception) && $this->display_exceptions): ?>
+    <h2>Exceção</h2>
+    <pre><?= $this->escapeHtml($this->exception->getMessage()) ?></pre>
+<?php endif; ?>

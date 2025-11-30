@@ -1,0 +1,23 @@
+<?php if (!empty($this->error)): ?>
+  <div class="error" style="color: #b00020; margin-bottom: 1rem;">
+    <?= $this->escapeHtml($this->error) ?>
+  </div>
+<?php endif; ?>
+
+<form method="post" action="<?= $this->url('auth', ['action' => 'register']) ?>">
+  <div style="max-width:420px; margin: 2rem auto; padding: 1.5rem; border: 1px solid #eee; border-radius: 8px;">
+    <h1 style="margin-bottom:1rem;">Cadastro</h1>
+
+    <label for="email">Email</label><br>
+    <input type="email" name="email" id="email" required style="width:100%; padding:0.5rem; margin-bottom:0.75rem;">
+    <br>
+
+    <label for="password">Senha</label><br>
+    <input type="password" name="password" id="password" required minlength="6" style="width:100%; padding:0.5rem; margin-bottom:1rem;">
+    <br>
+
+    <button type="submit" style="padding:0.6rem 1rem; cursor:pointer;">Cadastrar</button>
+    &nbsp;
+    <a href="<?= $this->url('auth', ['action' => 'login']) ?>">Voltar ao login</a>
+  </div>
+</form>
